@@ -1,0 +1,2 @@
+# forStudy
+to study Django 
